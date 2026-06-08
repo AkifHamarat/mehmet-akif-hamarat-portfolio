@@ -418,7 +418,7 @@ export default function Home() {
                       {content.role}
                     </p>
                   </div>
-                  <h1 className="max-w-4xl text-6xl leading-[0.92] font-semibold tracking-[-0.06em] text-slate-900 sm:text-7xl lg:text-[5.4rem]">
+                  <h1 className="max-w-4xl text-5xl leading-[0.94] font-semibold tracking-[-0.06em] text-slate-900 sm:text-6xl lg:text-[4.4rem]">
                     {content.heroTitle}
                   </h1>
                   <p className="max-w-3xl text-lg leading-8 text-slate-700 sm:text-xl">
@@ -532,7 +532,7 @@ export default function Home() {
           className="glass-card fade-in rounded-[2rem] px-6 py-7 sm:px-8 lg:px-10"
           data-delay="2"
         >
-          <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+          <div className="flex flex-col gap-3">
             <div>
               <p className="section-title">
                 {locale === "tr" ? "Seçili Projeler" : "Selected Projects"}
@@ -541,9 +541,6 @@ export default function Home() {
                 {content.projectsTitle}
               </h2>
             </div>
-            <p className="max-w-xl text-sm leading-7 text-slate-600">
-              {content.projectsBody}
-            </p>
           </div>
 
           <div className="mt-8 grid gap-4 xl:grid-cols-2">
