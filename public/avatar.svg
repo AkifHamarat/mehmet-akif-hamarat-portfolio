@@ -1,0 +1,20 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="84" fill="url(#bg)"/>
+  <circle cx="320" cy="246" r="122" fill="url(#face)"/>
+  <path d="M194 492C194 404.754 264.754 334 352 334H364C451.246 334 522 404.754 522 492V556H194V492Z" fill="#172033"/>
+  <path d="M216 250C216 184.83 268.83 132 334 132C398.668 132 451.176 184.03 452 248.5C429.193 225.599 407.744 214.149 353.5 218C312.476 220.912 263.39 250 216 250Z" fill="#172033"/>
+  <circle cx="486" cy="148" r="58" fill="#C96F2F"/>
+  <path d="M92 534C92 464.412 148.412 408 218 408H246C315.588 408 372 464.412 372 534V556H92V534Z" fill="#C96F2F" fill-opacity="0.18"/>
+  <text x="74" y="104" fill="#FCF7EE" font-size="44" font-family="Arial, sans-serif" letter-spacing="10">MEHMET AKIF</text>
+  <defs>
+    <linearGradient id="bg" x1="48" y1="36" x2="612" y2="604" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20304B"/>
+      <stop offset="0.52" stop-color="#172033"/>
+      <stop offset="1" stop-color="#C96F2F"/>
+    </linearGradient>
+    <linearGradient id="face" x1="240" y1="142" x2="391" y2="334" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6D0A8"/>
+      <stop offset="1" stop-color="#D49963"/>
+    </linearGradient>
+  </defs>
+</svg>
