@@ -401,8 +401,8 @@ export default function Home() {
               <div className="grid gap-6 md:grid-cols-[auto_1fr] md:items-center">
                 <div className="relative h-36 w-36 overflow-hidden rounded-[2rem] border border-white/60 bg-white/70 shadow-xl sm:h-44 sm:w-44">
                   <Image
-                    src="/avatar.svg"
-                    alt="Mehmet Akif Hamarat avatar"
+                    src="/profile-photo.jpg"
+                    alt="Mehmet Akif Hamarat profile photo"
                     fill
                     sizes="176px"
                     className="object-cover"
